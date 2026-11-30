@@ -2,12 +2,12 @@
 # Includes runtime libraries used by the Python rendering pipeline.
 numpy>=2.4.6
 Pillow>=13.0.0
-PyYAML>=6.0.3
+PyYAML>=6.0.4
 soundfile>=0.14.0
 
 pdoc>=16.0.0
 pytest>=9.2.0
-ruff>=0.17.3
+ruff>=0.17.6
 black>=26.10.1
 isort>=9.0.2
 mypy>=2.4.0
